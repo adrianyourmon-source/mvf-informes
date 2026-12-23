@@ -1,0 +1,92 @@
+/* 1.1.3 · Colores «MVF sobrio»: azul marino, un acento rojo y neutros. Se carga después de mobile-ui.css. */
+:root{--hd:#0d1b29;--navy:#0d1b29;--rojo:#d60a24;--pri:#17395f;--accent:#17395f;--soft:#e5ecf4;--bg:#eef1f5;--line:#d3dbe4;--ok:#1a7348;--gear:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%2280%2080%20864%20864%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%227%22%3E%3Cpath%20d%3D%22M478.0%20209.0L490.0%20155.0L534.0%20155.0L546.0%20209.0A305%20305%200%200%201%20634.1%20232.6L671.4%20191.8L709.6%20213.8L692.9%20266.6A305%20305%200%200%201%20757.4%20331.1L810.2%20314.4L832.2%20352.6L791.4%20389.9A305%20305%200%200%201%20815.0%20478.0L869.0%20490.0L869.0%20534.0L815.0%20546.0A305%20305%200%200%201%20791.4%20634.1L832.2%20671.4L810.2%20709.6L757.4%20692.9A305%20305%200%200%201%20692.9%20757.4L709.6%20810.2L671.4%20832.2L634.1%20791.4A305%20305%200%200%201%20546.0%20815.0L534.0%20869.0L490.0%20869.0L478.0%20815.0A305%20305%200%200%201%20389.9%20791.4L352.6%20832.2L314.4%20810.2L331.1%20757.4A305%20305%200%200%201%20266.6%20692.9L213.8%20709.6L191.8%20671.4L232.6%20634.1A305%20305%200%200%201%20209.0%20546.0L155.0%20534.0L155.0%20490.0L209.0%20478.0A305%20305%200%200%201%20232.6%20389.9L191.8%20352.6L213.8%20314.4L266.6%20331.1A305%20305%200%200%201%20331.1%20266.6L314.4%20213.8L352.6%20191.8L389.9%20232.6A305%20305%200%200%201%20478.0%20209.0Z%22%2F%3E%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22190%22%2F%3E%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%2270%22%2F%3E%3Cpath%20stroke-width%3D%224%22%20stroke-dasharray%3D%2240%2014%208%2014%22%20d%3D%22M90%20512H934M512%2090V934%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+/* El informe (vista previa y Word) conserva sus colores de siempre */
+#paper{--accent:#2458a6;--soft:#e9f0fc;--line:#dce3e8}
+html{background:var(--bg)}
+html.cubre{background:var(--navy)}html.cubre body{visibility:hidden}
+
+:root header{background:var(--hd) var(--gear) right -34px top -40px/190px no-repeat;border-bottom:4px solid var(--rojo)}
+:root header select{border-color:transparent}
+:root header #addEmployee{background:var(--rojo);border-color:transparent;color:#fff}
+:root .drive-status{color:#a9d8bd;background:none;border:0}
+:root .drive-status.pending{color:#ffc46b}
+:root .top h1{color:var(--hd)}
+:root .status{background:var(--soft);color:var(--pri)}
+:root button:focus-visible,:root a:focus-visible,:root summary:focus-visible,:root [role=button]:focus-visible{outline-color:var(--pri)}
+:root header :focus-visible,:root .bottom-nav button:focus-visible{outline-color:#9cc8ff}
+:root .bottom-nav button:focus-visible{outline-offset:-3px}
+
+:root .section .num{height:34px;width:34px;border-radius:10px;background:var(--soft);color:var(--pri);font-size:15px}
+:root .section summary{transition:background-color .25s,color .25s}
+:root .section h2{color:#1c2733}
+:root .section summary::after{color:#5b6875}
+:root .section[open] summary{background:var(--soft);border-bottom-color:var(--line)}
+:root .section[open] h2,:root .section[open] summary::after{color:var(--pri)}
+:root .section[open] .num{background:var(--pri);color:#fff}
+:root .section .section-check{color:var(--ok)}
+:root .section-body input:focus,:root .section-body textarea:focus,:root .section-body select:focus{border-color:var(--pri);box-shadow:0 0 0 3px #17395f38}
+:root .section-body .secondary:not(.recording):not(.remove-task){color:var(--pri);border-color:var(--line);background:#fff}
+:root .chip{border-color:var(--line);color:var(--pri);background:#fff;font-weight:600}
+:root .chip.active{background:var(--pri);border-color:var(--pri);color:#fff}
+:root .task-card{background:#fff;border-color:var(--line)}
+:root .task-title h3{color:var(--pri)}
+:root .task-upload label{background:var(--soft);border-color:var(--soft);color:var(--pri)}
+
+:root .fixed-actions #saveReport:not(.btn-ok){background:var(--soft);border-color:var(--soft);color:var(--pri);box-shadow:none}
+:root .fixed-actions #newReport{color:var(--pri);border:1.5px solid var(--line);background:#fff}
+:root .btn-ok,:root .btn-ok:disabled{background:#207447!important;border-color:#207447!important;color:#fff!important;opacity:1}
+:root .bottom-nav{background:var(--hd);border-top-color:var(--hd)}
+:root .bottom-nav button{color:#c3ccd6}
+:root .bottom-nav .active{color:#fff;background:var(--rojo)}
+
+:root .history-view{overflow:hidden;border-color:var(--line)}
+:root .history-head{margin:-20px -20px 16px;padding:20px;background:var(--hd) var(--gear) right -40px bottom -60px/180px no-repeat}
+@media(max-width:600px){:root .history-head{margin:-16px -12px 16px;padding:18px 16px}}
+:root .history-head h2{color:#fff}:root .history-head p{color:#dbe5f0}:root .history-head input{border-color:transparent}
+:root .board-weekbar .secondary{color:var(--pri);background:var(--soft);border-color:var(--soft)}
+:root .history-row{background:#fff;border-color:var(--line)}
+:root .history-badge{background:var(--soft);color:var(--pri)}
+:root .board-badge.is-open{background:#fdeed6;color:#8a4600}
+:root .board-badge.is-closed{background:#e0f2e7;color:#17633e}
+:root .board-badge.is-pending{background:#e9ebee;color:#3f4b57}
+:root .toast{background:var(--hd)}
+/* El aviso sale encima de los botones, para que se vea «Guardado» */
+:root body[data-view=editor] .toast{bottom:calc(200px + env(safe-area-inset-bottom))}
+:root .mini-loader{color:var(--pri)}
+
+/* ---------- Animaciones. Todo cuelga de .anim: con «reducir movimiento» la app queda quieta ---------- */
+.anim{--spring:cubic-bezier(.2,1.5,.4,1);--out:cubic-bezier(.2,.8,.2,1)}
+#splash{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;touch-action:none}
+#splash .sp-bg{position:absolute;inset:0;background:var(--navy);overflow:hidden}
+#splash .sp-deco{position:absolute;fill:none;stroke:#6f93a3;stroke-width:1.5}
+#splash .sp-stage{position:relative;display:flex;flex-direction:column;align-items:center}
+#splash .sp-mark{width:min(60vw,250px);height:auto;overflow:visible;display:block}
+#splash .sp-text{margin-top:22px;color:#fff;text-align:center;text-transform:uppercase;font-family:Arial,Roboto,system-ui,sans-serif;line-height:1.2}
+#splash .sp-text b,#splash .sp-text span{display:block;overflow:hidden}
+#splash .sp-text b{font-size:17px}
+#splash .sp-text span{font-size:12.5px;padding-top:5px}
+#splash .sp-text i{display:block;height:1px;margin-top:5px;background:#6f93a3}
+
+.btn-in{display:inline-flex;align-items:center;justify-content:center;gap:8px;pointer-events:none}
+.btn-in svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-in svg.gear{fill:currentColor;stroke:none;animation:sc-spin .9s linear infinite}
+.is-working:disabled{opacity:1}
+body.guardando{pointer-events:none}
+.anim button{transition:transform .32s var(--spring),background-color .2s,border-color .2s,color .2s,box-shadow .2s}
+.anim button:hover{transform:none}
+.anim button:active{transform:scale(.95);transition-duration:.07s}
+.anim .primary{box-shadow:inset 0 -3px 0 #0d1b2940}
+.anim .primary:active{box-shadow:inset 0 2px 0 #0d1b2940}
+.anim .has-ripple{position:relative;overflow:hidden}
+.anim .ripple{position:absolute;border-radius:50%;background:currentColor;pointer-events:none}
+
+.anim .bottom-nav button{position:relative;z-index:1}
+.anim .nav-pill~.active{background:transparent}
+.anim .nav-pill{position:absolute;z-index:0;top:4px;left:0;border-radius:9px;background:var(--rojo);transition:transform .42s cubic-bezier(.3,1.25,.4,1),width .3s var(--out)}
+.anim .section summary::after{transition:transform .3s var(--out)}
+.anim .chip{transition:transform .32s var(--spring),background-color .22s,border-color .22s,color .22s}
+.anim .toast.show{display:flex;align-items:center;gap:12px}
+.anim .toast svg{width:24px;height:24px;flex:none}
+.anim #busyOverlay{animation:ov-in .2s ease-out}
+@keyframes ov-in{from{opacity:0}}
+@media print{#splash,.nav-pill{display:none!important}}

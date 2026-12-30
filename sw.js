@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el teléfono para que abra sin internet.
 // Al cambiar archivos de la app, sube el número de CACHE.
-const CACHE = 'mvf-informes-web-v8-1.1.4';
+const CACHE = 'mvf-informes-web-v11-1.2.3';
 const FILES = ['./', 'index.html', 'mobile-ui.css', 'tema-mvf.css', 'mobile-ui.js', 'anim.js', 'history-app.js', 'drive-config.js', 'drive-sync.js',
   'jszip.min.js', 'calera-template.docx', 'mvf-logo.png', 'app-logo.png', 'signature.png', 'manifest.webmanifest',
   'icon-180.png', 'icon-192.png', 'icon-512.png',

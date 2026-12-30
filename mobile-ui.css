@@ -44,10 +44,15 @@ body{padding-bottom:calc(220px + env(safe-area-inset-bottom))}
 #paper h3{font-family:'Pluto Sans Cond Light','Arial Narrow',Arial,sans-serif;font-weight:400}
 #paper .report-meta th,#paper .report-name,#paper .steps th{font-family:'Pluto Sans Cond Black','Arial Narrow',Arial,sans-serif;font-weight:400}
 #paper .paper-photo-task strong,#paper .paper-photo-task p,#paper .comparison-group strong{font-family:inherit;font-size:11px;color:#26323b;font-weight:400}
-#paper .paperphotos{display:flex;flex-direction:column;align-items:center;gap:8px}
-#paper .paperphotos img{display:block;width:auto;max-width:62%;max-height:240px;height:auto;aspect-ratio:auto;object-fit:contain;margin:0 auto;
-  -webkit-mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 93%,transparent);
-  -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+#paper .paperphotos{display:grid;grid-template-columns:1fr 1fr;justify-items:center;align-items:center;gap:8px}
+#paper .paperphotos img{grid-column:1/-1}
+#paper .paperphotos img.tall{max-width:227px;max-height:265px}
+#paper .paperphotos img.left,#paper .paperphotos img.right{margin:0}
+#paper .paperphotos img.left{grid-column:1;justify-self:end}
+#paper .paperphotos img.right{grid-column:2;justify-self:start}
+#paper .paperphotos img{display:block;width:auto;max-width:280px;max-height:210px;height:auto;aspect-ratio:auto;object-fit:contain;margin:0 auto;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 96%,transparent);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
 
 /* 1.1 · Cuadro de informes semanales y botón Cerrar informe */
 .fixed-actions #saveReport{order:1}
